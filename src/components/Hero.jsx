@@ -1,7 +1,9 @@
 function Hero() {
     return (
-        <section>
-            <h2>Hero Section</h2>
+        <section className="section">
+            <div className="container text-center">
+                <h2>Hero Section</h2>
+            </div>
         </section>
     );
 }

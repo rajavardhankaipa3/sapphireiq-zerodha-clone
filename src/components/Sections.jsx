@@ -1,7 +1,9 @@
 function Sections() {
     return (
-        <section>
-            <h2>Feature and Content Sections</h2>
+        <section className="section">
+            <div className="container">
+                <h2>Feature and Content Sections</h2>
+            </div>
         </section>
     );
 }

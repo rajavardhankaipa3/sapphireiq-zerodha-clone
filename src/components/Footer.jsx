@@ -1,7 +1,9 @@
 function Footer() {
     return (
         <footer>
-            <h2>Footer Section</h2>
+            <div className="container">
+                <h2>Footer Section</h2>
+            </div>
         </footer>
     );
 }

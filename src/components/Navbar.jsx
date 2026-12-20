@@ -1,7 +1,7 @@
 function Navbar() {
     return (
         <header>
-            <nav>
+            <nav className="container">
                 <h2>Navbar Section</h2>
             </nav>
         </header>
